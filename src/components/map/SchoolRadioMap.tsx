@@ -7,6 +7,7 @@ import { mapConfig } from '../../config/mapConfig'
 import RegionLayer from './RegionLayer'
 import RegionLabels from './RegionLabels'
 import MapControls from './MapControls'
+import RadioLayer from './RadioLayer'
 
 export default function SchoolRadioMap() {
   const [data, setData] = useState<RegionData>()
@@ -34,7 +35,7 @@ export default function SchoolRadioMap() {
       <RegionLayer regions={data.regions} />
       <RegionLabels labels={data.labels} />
       <MapControls bounds={data.bounds} />
-      <div className="layer-key"><span aria-hidden="true" />Regiones educativas</div>
+      <RadioLayer />
     </MapContainer>
   )
 }

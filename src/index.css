@@ -19,7 +19,42 @@ main { flex: 1; min-height: 0; position: relative; }
 .home-control { right: 14px; top: 116px; display: grid; place-items: center; cursor: pointer; }
 .home-control:hover { background: #edf5f1; }
 .layer-key { pointer-events: none; bottom: 26px; left: 14px; display: flex; align-items: center; gap: 9px; padding: 8px 12px; background: #fff; color: #234d4c; font-size: 12px; font-weight: 600; }
-.layer-key span { width: 15px; height: 12px; background: #bdd6cb; border: 1.5px solid #396764; border-radius: 2px; }
+.layer-key { flex-direction: column; align-items: flex-start; gap: 4px; }
+.layer-key div { display: flex; align-items: center; gap: 8px; }
+.layer-key button { pointer-events: auto; text-decoration: underline; cursor: pointer; }
+.region-swatch { width: 15px; height: 12px; background: #bdd6cb; border: 1.5px solid #396764; border-radius: 2px; }
+.radio-swatch { width: 14px; height: 14px; border: 2px solid white; border-radius: 50%; background: #943560; box-shadow: 0 0 0 1px #943560; }
+.radio-pin { display: grid; place-items: center; background: #943560; color: white; border-radius: 50%; border: 2px solid white; box-shadow: 0 1px 4px #301a2d88; }
+.radio-pin svg { width: 18px; height: 18px; }
+.radio-pin.is-selected, .radio-pin:focus-visible { background: #5c1035; outline: 3px solid #f6ca5d; outline-offset: 1px; }
+.radio-detail { position: absolute; z-index: 900; inset: 16px auto auto 16px; width: min(320px, 43%); max-height: calc(100% - 40px); overflow: hidden; display: flex; flex-direction: column; background: white; color: #203f41; border: 1px solid #bbc9c4; border-radius: 14px; box-shadow: 0 6px 26px #15352d33; animation: detail-in .15s ease-out; }
+.radio-detail[data-right=true] { left: auto; right: 70px; width: min(320px, calc(50% - 88px)); }
+.radio-detail[data-closing=true] { animation: detail-out .15s ease-in both; }
+.radio-detail header { display: flex; align-items: center; justify-content: space-between; padding: 3px 8px 3px 18px; background: #f2f6f3; border-bottom: 1px solid #dbe4df; font-size: 13px; font-weight: 650; }
+.radio-detail header button { cursor: pointer; font-size: 25px; width: 40px; height: 40px; }
+.detail-body { padding: 18px; overflow: auto; overscroll-behavior: contain; }
+.detail-body img { width: 100%; height: 84px; object-fit: contain; object-position: left; margin-bottom: 12px; }
+.detail-body h2 { font-size: 23px; font-weight: 700; line-height: 1.15; }
+.frequency { color: #853257; font-weight: 650; margin-top: 6px; }
+.detail-body dl { margin-top: 14px; }
+.detail-body dl div { display: grid; grid-template-columns: 42% 1fr; gap: 6px; padding: 7px 0; border-top: 1px solid #e3ebe6; font-size: 14px; }
+.detail-body dt, .nearby small { color: #576d69; }
+.detail-body dd { font-weight: 600; }
+.radio-links a, .nearby button { display: block; padding: 9px 0; color: #175f58; text-decoration: underline; }
+.nearby { margin-top: 14px; border-top: 1px solid #dbe4df; padding-top: 12px; }
+.nearby h3 { font-weight: 650; }
+.nearby button { cursor: pointer; text-align: left; }
+.nearby small { margin-left: 4px; }
+@keyframes detail-in { from { opacity: 0; transform: translateY(6px); } }
+@keyframes detail-out { to { opacity: 0; transform: translateY(6px); } }
+@media (max-width: 640px) {
+  .radio-detail, .radio-detail[data-right=true] { inset: auto 6px 20px; width: auto; max-height: calc(50% - 18px); }
+  .radio-detail[data-top=true] { top: 6px; bottom: auto; right: 68px; }
+  .detail-body img { width: 76px; height: 60px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .radio-detail, .radio-detail[data-closing=true] { animation: none; }
+}
 .region-map .region-number { display: grid; place-items: center; width: 24px; height: 24px; padding: 0; border-radius: 50%; border: 1px solid #97ada6; color: #234944; background: #fffffff2; font: 700 12px/1 "Segoe UI", sans-serif; box-shadow: none; pointer-events: none; }
 .region-map .region-tip { color: #173f3b; font-weight: 600; }
 .region-map :focus-visible { outline: 3px solid #165780; outline-offset: -3px; }

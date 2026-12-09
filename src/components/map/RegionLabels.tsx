@@ -19,7 +19,7 @@ export default function RegionLabels({ labels }: { labels: RegionLabel[] }) {
         const pixel = anchor.multiplyBy(scale)
         if (accepted.some(other => pixel.distanceTo(other) < gap)) continue
         accepted.push(pixel)
-        tooltip({ direction: 'center', permanent: true, className: 'region-number', opacity: 1 })
+        tooltip({ pane: 'overlayPane', direction: 'center', permanent: true, className: 'region-number', opacity: 1 })
           .setLatLng(map.unproject(anchor, 0)).setContent(String(id)).addTo(group)
       }
     }
