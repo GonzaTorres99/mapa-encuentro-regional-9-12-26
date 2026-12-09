@@ -2,12 +2,13 @@ import { useCallback, useState } from 'react'
 import Header from './components/Header'
 import SchoolRadioMap from './components/map/SchoolRadioMap'
 import RadioLayer from './components/map/RadioLayer'
-import RadioTable from './components/radios/RadioTable'
+import RadioTable, { type RadioSort } from './components/radios/RadioTable'
 import { useRadios } from './data/useRadios'
 import type { Radio } from './data/radios'
 
 export default function App() {
   const [table, setTable] = useState(false)
+  const [sort, setSort] = useState<RadioSort>('name')
   const [selected, select] = useState<Radio | null>(null)
   const [target, setTarget] = useState<Radio | null>(null)
   const catalog = useRadios()
@@ -34,7 +35,7 @@ export default function App() {
             target={target} onNavigated={finishNavigation} />
         </SchoolRadioMap>
       </div>
-      {table && <RadioTable catalog={catalog} onNavigate={navigate} />}
+      {table && <RadioTable catalog={catalog} onNavigate={navigate} sort={sort} onSort={setSort} />}
     </main>
   </div>
 }

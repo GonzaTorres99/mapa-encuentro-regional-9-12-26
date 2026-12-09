@@ -151,7 +151,14 @@ main { flex: 1; min-height: 0; position: relative; }
 .directory-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 5px 12px; margin-bottom: 15px; }
 .directory-heading p { color: #526d64; font-size: 13px; }
 .directory h2 { font-size: clamp(24px, 2.4vw, 34px); line-height: 1.15; font-weight: 720; letter-spacing: -.035em; }
-.directory-heading > span { color: #4e675f; font-size: 14px; }
+.directory-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; color: #4e675f; font-size: 14px; }
+.directory-sort { display: flex; align-items: center; gap: 7px; color: #22564e; font-weight: 600; }
+.directory-sort svg { width: 16px; height: 16px; }
+.directory-sort select {
+  min-height: 44px; padding: 6px 10px; border: 1px solid #adcbc1; border-radius: 9px;
+  background-color: #fff; font: inherit; color: inherit; cursor: pointer; transition: background-color 160ms;
+}
+.directory-sort select:hover { background-color: #edf5f1; }
 .table-scroll { overflow: auto; overscroll-behavior: contain; max-width: 100%; min-height: 0; border: 1px solid #c3d3ca; border-radius: 12px; background: white; }
 .directory table { width: 100%; min-width: 1030px; border-spacing: 0; border-collapse: separate; text-align: left; font-size: 14px; }
 .directory :is(th,td) { padding: 9px 12px; vertical-align: middle; }
@@ -198,7 +205,9 @@ main { flex: 1; min-height: 0; position: relative; }
   .view-toggle svg { width: 16px; }
   .directory { padding: 10px 6px; }
   .directory-heading { padding-inline: 5px; }
+  .directory-tools, .directory-sort { width: 100%; }
+  .directory-sort select { flex: 1; min-width: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .locate, .view-toggle { transition: none; }
+  .locate, .view-toggle, .directory-sort select { transition: none; }
 }
