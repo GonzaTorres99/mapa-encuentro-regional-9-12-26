@@ -233,11 +233,13 @@
     "latitud": -34.59425777,
     "longitud": -58.62469187,
     "frecuencia": "94.5",
-    "enlaces": [],
+    "enlaces": [
+      "https://linktr.ee/Radio_tecnica2?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0DMTAwAHBkb2YCc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnUZxtyhUkARDftUTcbqB398AVHWveOK-J6M8t_MsmbkM0R0a2JwqbCmhxK-Q_aem_kVV2UNc1Gle73JoUpfuJsQ"
+    ],
     "logo": "/images/radios/radio-11.webp",
     "filaOrigen": 18,
     "ubicacionOriginal": "-34.59425776702222, -58.62469187398131",
-    "canalTransmisionOriginal": null,
+    "canalTransmisionOriginal": "https://linktr.ee/Radio_tecnica2?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0DMTAwAHBkb2YCc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnUZxtyhUkARDftUTcbqB398AVHWveOK-J6M8t_MsmbkM0R0a2JwqbCmhxK-Q_aem_kVV2UNc1Gle73JoUpfuJsQ",
     "regionGeografica": 7,
     "tipoLogo": "imagen_planilla",
     "observaciones": [],
@@ -485,7 +487,7 @@
   },
   {
     "id": "radio-23",
-    "nombre": "La 88,9",
+    "nombre": "La 88.9",
     "region": 15,
     "distrito": "Bragado",
     "localidad": "Bragado",
@@ -558,11 +560,13 @@
     "latitud": -35.77088349,
     "longitud": -58.50979265,
     "frecuencia": null,
-    "enlaces": [],
+    "enlaces": [
+      "https://play.google.com/store/apps/details?id=com.fmelpueblazo"
+    ],
     "logo": "/images/radios/radio-26.webp",
     "filaOrigen": 33,
     "ubicacionOriginal": "-35.77088349333534, -58.509792649717696",
-    "canalTransmisionOriginal": null,
+    "canalTransmisionOriginal": "Escucha esta radio!. Acá podes descargala https://play.google.com/store/apps/details?id=com.fmelpueblazo",
     "regionGeografica": 17,
     "tipoLogo": "imagen_planilla",
     "observaciones": [],
@@ -579,11 +583,13 @@
     "latitud": -35.67917,
     "longitud": -58.43654,
     "frecuencia": "88.3",
-    "enlaces": [],
+    "enlaces": [
+      "https://www.facebook.com/secundaria.villanueva?rdid=GDXwARhN2cpUmdZx&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1FKWBejRUX%2F#"
+    ],
     "logo": "/images/radios/radio-27.webp",
     "filaOrigen": 34,
     "ubicacionOriginal": "-35.67917, -58.43654",
-    "canalTransmisionOriginal": null,
+    "canalTransmisionOriginal": "https://www.facebook.com/secundaria.villanueva?rdid=GDXwARhN2cpUmdZx&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1FKWBejRUX%2F#",
     "regionGeografica": 17,
     "tipoLogo": "imagen_planilla",
     "observaciones": [],
@@ -600,11 +606,13 @@
     "latitud": -37.11214878333559,
     "longitud": -56.867286467939806,
     "frecuencia": null,
-    "enlaces": [],
+    "enlaces": [
+      "https://www.youtube.com/@radioescuelapinamar/streams"
+    ],
     "logo": null,
     "filaOrigen": 35,
     "ubicacionOriginal": "-34.67123162195451, -58.352878911395756",
-    "canalTransmisionOriginal": null,
+    "canalTransmisionOriginal": "https://www.youtube.com/@radioescuelapinamar/streams",
     "regionGeografica": 18,
     "tipoLogo": "sin_logo",
     "observaciones": [],
