@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root { font-family: "Source Sans 3", "Segoe UI", sans-serif; color: #183d40; }
+body { margin: 0; }
+.app-shell { height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
+.masthead { display: flex; align-items: center; gap: 16px; padding: 9px clamp(14px, 3vw, 40px); background: white; border-bottom: 3px solid #337e77; }
+.masthead img { width: 52px; height: 52px; object-fit: contain; }
+.masthead div { border-left: 1px solid #d4deda; padding-left: 16px; }
+.masthead h1 { font-size: clamp(18px, 2.2vw, 27px); line-height: 1.2; font-weight: 700; letter-spacing: -.035em; }
+.masthead p { font-size: clamp(11px, 1.2vw, 14px); color: #4c6466; margin-top: 2px; }
+main { flex: 1; min-height: 0; position: relative; }
+.region-map, .map-status { height: 100%; background: #edf2ed; }
+.map-status { display: grid; place-content: center; justify-items: center; gap: 12px; }
+.map-status button { text-decoration: underline; cursor: pointer; }
+.region-map .leaflet-tile-pane { filter: saturate(.55); }
+.region-map .leaflet-control-zoom { border: 1px solid #afc0bd; margin: 14px; border-radius: 8px; overflow: hidden; }
+.region-map .leaflet-control-zoom a, .home-control { width: 44px; height: 44px; line-height: 44px; color: #234d4c; background: white; }
+.home-control, .layer-key { position: absolute; z-index: 800; border: 1px solid #afc0bd; border-radius: 8px; box-shadow: 0 1px 5px #203c332a; }
+.home-control { right: 14px; top: 116px; display: grid; place-items: center; cursor: pointer; }
+.home-control:hover { background: #edf5f1; }
+.layer-key { pointer-events: none; bottom: 26px; left: 14px; display: flex; align-items: center; gap: 9px; padding: 8px 12px; background: #fff; color: #234d4c; font-size: 12px; font-weight: 600; }
+.layer-key span { width: 15px; height: 12px; background: #bdd6cb; border: 1.5px solid #396764; border-radius: 2px; }
+.region-map .region-number { display: grid; place-items: center; width: 24px; height: 24px; padding: 0; border-radius: 50%; border: 1px solid #97ada6; color: #234944; background: #fffffff2; font: 700 12px/1 "Segoe UI", sans-serif; box-shadow: none; pointer-events: none; }
+.region-map .region-tip { color: #173f3b; font-weight: 600; }
+.region-map :focus-visible { outline: 3px solid #165780; outline-offset: -3px; }
+@media (max-width: 480px) {
+  .masthead { gap: 10px; padding: 7px 12px; }
+  .masthead img { width: 42px; height: 42px; }
+  .masthead div { padding-left: 10px; }
+}
