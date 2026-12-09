@@ -16,6 +16,15 @@ export interface Radio {
 
 let pending: Promise<Radio[]> | undefined
 
+export function radioLogo(radio: Radio) {
+  return import.meta.env.BASE_URL + (radio.logo || '/images/radios/logo-generico.webp').replace(/^\//, '')
+}
+
+export function radioFrequency(radio: Radio) {
+  if (radio.id === 'radio-43' || !radio.frecuencia) return null
+  return radio.frecuencia.replace(/\s*mhz$/i, '') + ' MHz'
+}
+
 async function fetchRadios(): Promise<Radio[]> {
   const response = await fetch(import.meta.env.BASE_URL + 'data/radios.json')
   if (!response.ok) throw new Error('No se pudieron cargar las radios')

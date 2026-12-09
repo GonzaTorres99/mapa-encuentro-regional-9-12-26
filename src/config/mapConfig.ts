@@ -10,6 +10,7 @@ export const mapConfig = {
   labelGap: 5,
   zoomSnap: 0.25,
   maxZoom: 19,
+  radioZoom: 14,
 }
 export function regionStyle(id: number): PathOptions {
   return { color: '#396764', weight: 1.3, opacity: 0.92,
